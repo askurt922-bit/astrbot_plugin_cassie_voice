@@ -1,0 +1,6 @@
+name: astrbot_plugin_cassie_voice
+display_name: Cassie 会话语音开关
+desc: 在当前会话开启、关闭或查询 AstrBot 语音回复。
+version: v1.0.0
+author: askurt922-bit
+repo: https://github.com/askurt922-bit/astrbot_plugin_cassie_voice
