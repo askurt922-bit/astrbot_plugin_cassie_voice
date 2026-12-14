@@ -1,6 +1,18 @@
 name: astrbot_plugin_cassie_voice
 display_name: Cassie 会话语音开关
-desc: 在当前会话开启、关闭或查询 AstrBot 语音回复。
-version: v1.0.0
+desc: 独立控制每个会话的语音回复，支持开启、关闭和查询 TTS 状态，无需修改全局配置。
+version: "v1.0.0"
 author: askurt922-bit
 repo: https://github.com/askurt922-bit/astrbot_plugin_cassie_voice
+
+category: utility
+
+tags:
+  - TTS
+  - 语音回复
+  - 语音开关
+  - Discord
+  - Voice
+
+support_platforms:
+  - discord
